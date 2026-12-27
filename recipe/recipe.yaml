@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.6.0.1"
+  version: "1.6.0.2"
   python_min: "3.11"
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/spacr/spacr-${{ version }}.tar.gz
-  sha256: 9e38b4bc10de3795feaa798a76899235d1b5fcf0ff62df147a0bdf0d57a83c00
+  sha256: a1d18562601f92e8bee342314a43b2fb12f56c2c35262a900b6566de7c1edda8
 
 build:
   number: 0
